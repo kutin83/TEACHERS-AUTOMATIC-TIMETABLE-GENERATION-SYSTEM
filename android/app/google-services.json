@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "77792776528",
+    "project_id": "schooltime-9411d",
+    "storage_bucket": "schooltime-9411d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:77792776528:android:2edba07109298fa692dc55",
+        "android_client_info": {
+          "package_name": "com.example.university_timetable"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZaC6_RpAIgsNK84Ec9mXWlKSzTcLokGQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
